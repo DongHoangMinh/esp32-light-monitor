@@ -14,7 +14,7 @@ const pool = new Pool({
   user: "postgres",
   host: "localhost",
   database: "iotdb",
-  password: "minhtinh",
+  password: "Matkhau",
   port: 5432,
 });
 
